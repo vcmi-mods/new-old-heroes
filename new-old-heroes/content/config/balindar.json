@@ -39,10 +39,22 @@
 			},
 			"bonuses" : {
 				"archMage2enchanter" : {
-					"subtype" : "stoneGolem"
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "stoneGolem",
+							"includeUpgrades" : false
+						}
+					]
 				},
 				"mage2enchanter" : {
-					"subtype" : "ironGolem"
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "ironGolem",
+							"includeUpgrades" : false
+						}
+					]
 				}
 			}
 		},
